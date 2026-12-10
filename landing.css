@@ -1,0 +1,261 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Work sans", sans-serif;
+
+    line-height: 1.6;
+}
+
+.sec-title {
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.sec-title+p {
+    color: #64748b;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0f172af2;
+    padding: 20px 30px;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    position: fixed;
+}
+
+.navigation .logo {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+.navigation nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navigation nav ul a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    margin-right: 25px;
+    letter-spacing: 1px;
+}
+
+.navigation nav ul a:hover {
+    color: #312e81;
+}
+
+.hero {
+    min-height: 100vh;
+    padding: 100px 20px 60px;
+    background: linear-gradient(135deg, #0f172a, #312e81);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero-content {
+    width: 650px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    color: #cbd5e1;
+    margin-bottom: 35px;
+}
+
+.hero-buttons .btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 25px;
+    margin-right: 20px;
+    border: 2px solid #6366f1;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hero-buttons .btn:first-of-type {
+    background-color: #6366f1;
+    color: white;
+}
+
+.hero-buttons .btn:first-of-type:hover {
+    background: #4f46e5;
+    border-color: #4f46e5;
+}
+
+.hero-buttons .btn:last-of-type {
+    background-color: #312e81;
+    color: white;
+}
+
+.hero-buttons .btn:last-of-type:hover {
+    background: #ffffff1a;
+}
+
+.features {
+    padding: 100px 0;
+    text-align: center;
+    background-color: #f8fafc;
+}
+
+.features-content {
+    width: 1060px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px 24px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+}
+
+.feature-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #6b6969;
+}
+
+.testimonials {
+    padding: 100px 0;
+    text-align: center;
+    background-color: #f8fafc;
+}
+
+.testimonials-content {
+    width: 1060px;
+    padding-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.testimonial-card {
+    max-width: 340px;
+    padding: 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.testimonial-card p {
+    color: #1e293b;
+}
+
+.testimonial-card .author {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+}
+
+.testimonial-card img {
+    border-radius: 50%;
+}
+
+.testimonial-card .text span {
+    font-size: 14px;
+    color: #777;
+}
+
+footer {
+    background-color: #0f172a;
+    padding: 80px 40px 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 30px;
+}
+
+.footer-content h4 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.footer-content ul {
+    list-style: none;
+}
+
+.footer-content nav a {
+    display: block;
+    text-decoration: none;
+    color: #cbd5e1;
+    margin-bottom: 6px;
+}
+
+.about p {
+    color: #cbd5e1;
+}
+
+.contact ul li a {
+    display: block;
+    text-decoration: none;
+    color: #cbd5e1;
+    margin-bottom: 6px;
+}
+
+.footer-content a:hover {
+    color: #a5b4fc;
+}
+
+footer .copyright {
+    width: calc(100% - 60px);
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding: 15px 20px;
+    border-top: 1px solid #1e293b;
+    color: #cbd5e1;
+    font-size: 14px;
+}
